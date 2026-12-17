@@ -1,0 +1,10 @@
+redeemer:
+  beacon-radius: 33
+
+wallet:
+  endpoint: "https://example.com/api/payout"
+  auth-token: "replace-with-auth-token"
+  admin-wallet: "ADMIN_WALLET_ADDRESS"
+  asset-symbol: "CRTS"
+  payout-amount: 1.0
+  timeout-seconds: 15

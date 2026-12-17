@@ -1,0 +1,14 @@
+name: BeaconRedeemer
+main: com.example.beaconredeemer.BeaconRedeemerPlugin
+version: ${version}
+api-version: '1.20'
+depend: [AmethystControl]
+commands:
+  redeemer:
+    description: Redeems a minted crystal when near a beacon and triggers a crypto payout.
+    usage: /redeemer
+    permission: beaconredeemer.redeem
+permissions:
+  beaconredeemer.redeem:
+    description: Allows a player to redeem minted crystals with the redeemer service.
+    default: true
